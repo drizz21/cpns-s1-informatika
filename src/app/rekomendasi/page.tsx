@@ -14,7 +14,7 @@ import { formatNumber, formatTanggalWaktu } from "@/lib/format";
 export const metadata: Metadata = {
   title: "30 Formasi Rekomendasi S-1 Informatika — Kuota Besar, Jurusan Sedikit",
   description:
-    "30 formasi CPNS 2026 pilihan untuk S-1 Informatika: formasi Umum, kuota minimal 2 kursi, estimasi rasio di bawah 15 : 1, skor 40% kuota + 30% jurusan + 30% estimasi rasio. Total 1.040 kursi di 8 instansi. Skor dan estimasi adalah model situs ini, bukan data resmi BKN.",
+    "30 formasi CPNS 2026 pilihan untuk S-1 Informatika: formasi Umum, kuota minimal 2 kursi, estimasi rasio di bawah 15 : 1, skor 40% kuota + 30% jurusan + 30% estimasi rasio. Total 1.056 kursi di 8 instansi. Skor dan estimasi adalah model situs ini, bukan data resmi BKN.",
   alternates: { canonical: "/rekomendasi/" },
   openGraph: {
     title: "30 Formasi Rekomendasi CPNS 2026 untuk S-1 Informatika",

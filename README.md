@@ -4,8 +4,8 @@ Situs statis yang merapikan data resmi formasi CPNS 2026 dari portal SSCASN BKN 
 
 - **Beranda (`/`)** — menjelajahi **semua 526 formasi** yang menerima `S-1 INFORMATIKA` (pencarian, filter instansi, jenis formasi, chip tier `< 30` / `< 20` / fokus `< 10` / eksklusif, urutan, pagination).
 - **Halaman fokus (`/s1-informatika/`)** — tetap fokus `S-1 INFORMATIKA` dengan tiga tingkat kekhususan: **< 10 jurusan** (54 formasi), **< 20 jurusan** (328), dan **< 30 jurusan** (332, termasuk **2 formasi yang hanya menerima `S-1 INFORMATIKA`**). Urutan bawaan: kebutuhan terbanyak; tersedia tombol *Hanya S-1 Informatika*.
-- **30 formasi rekomendasi (`/rekomendasi/`)** — halaman khusus berisi 30 formasi pilihan (semuanya Umum, kuota ≥ 2 kursi, estimasi rasio < 15 : 1) dengan skor 40% kuota + 30% sedikitnya jurusan + 30% estimasi rasio. Total 1.040 kursi di 8 instansi. Skor dan estimasi adalah **model situs ini**, bukan angka resmi BKN.
-- **Rasio pelamar (`/rasio-pelamar/`)** — rasio pelamar & submit CPNS 2026 di **23 instansi** dari rilis resmi BKN 18 Des 2026 09.00 WIB, lengkap dengan grafik, riwayat 9 rilis BKN, irisan S-1 Informatika, **kalkulator keketatan**, dan **daftar formasi S-1 Informatika per instansi** yang bisa dibuka dari tabel (diurutkan dari estimasi rasio paling longgar, dengan penanda tier & estimasi).
+- **30 formasi rekomendasi (`/rekomendasi/`)** — halaman khusus berisi 30 formasi pilihan (semuanya Umum, kuota ≥ 2 kursi, estimasi rasio < 15 : 1) dengan skor 40% kuota + 30% sedikitnya jurusan + 30% estimasi rasio. Total 1.056 kursi di 8 instansi. Skor dan estimasi adalah **model situs ini**, bukan angka resmi BKN.
+- **Rasio pelamar (`/rasio-pelamar/`)** — rasio pelamar & submit CPNS 2026 di **23 instansi** dari rilis resmi BKN 19 Des 2026 12.30 WIB, lengkap dengan grafik, riwayat 10 rilis BKN, irisan S-1 Informatika, **kalkulator keketatan**, dan **daftar formasi S-1 Informatika per instansi** yang bisa dibuka dari tabel (diurutkan dari estimasi rasio paling longgar, dengan penanda tier & estimasi).
 - **Detail formasi (`/formasi/[id]/`)** — 526 halaman statis berisi kualifikasi pendidikan, uraian tugas, persyaratan dokumen, lokasi penempatan, ringkasan data, dan panel rasio instansi.
 
 > Proyek riset data independen. Bukan situs resmi BKN, KemenPAN-RB, atau instansi mana pun. Selalu verifikasi di [portal SSCASN](https://sscasn.bkn.go.id/daftar-formasi).
@@ -36,23 +36,23 @@ Data formasi diambil ulang dari API SSCASN/BKN pada **19 Des 2026 10.03 WIB** (`
 - **Kebutuhan** — field `jumlah` pada data resmi (bukan jumlah pelamar).
 - **Catatan selisih** — tier `< 30` hanya menambah 4 formasi dibanding `< 20` (semuanya berjumlah 20–29 jurusan), sehingga jumlah formasi `< 20` dan `< 30` hampir sama.
 
-## Ringkasan rasio pelamar CPNS 2026 (rilis BKN 18 Des 2026, 09.00 WIB)
+## Ringkasan rasio pelamar CPNS 2026 (rilis BKN 19 Des 2026, 12.30 WIB)
 
 | Ukuran | Nilai |
 | --- | --- |
 | Instansi dalam rilis BKN | **23** |
-| Total pelamar (memilih formasi) | **2.190.524** |
-| Sudah submit (tuntas) | **1.329.711** (60,7%) |
+| Total pelamar (memilih formasi) | **2.521.247** |
+| Sudah submit (tuntas) | **1.691.797** (67,1%) |
 | Total kebutuhan (kursi) di 23 instansi | **142.954** |
-| Rata-rata nasional | **15,3 : 1** pelamar/kursi · submit **9,3 : 1** |
-| Rasio tertinggi | Kemenkum **102,1 : 1** (submit) |
-| Rasio terendah | Kemenkes **2,7 : 1** (submit) |
-| Rilis BKN yang direkam | 9 snapshot (1–18 Des 2026) |
+| Rata-rata nasional | **17,6 : 1** pelamar/kursi · submit **11,8 : 1** |
+| Rasio tertinggi | Kemenkum **126,2 : 1** (submit) |
+| Rasio terendah | Kemenkes **3,4 : 1** (submit) |
+| Rilis BKN yang direkam | 10 snapshot (1–19 Des 2026) |
 
-- **Sumber pelamar & submit** — infografis resmi BKN di Instagram [@bkngoidofficial](https://www.instagram.com/bkngoidofficial/), snapshot 18 Des 2026 09.00 WIB. Tidak ada API/endpoint statistik pelamar publik di portal BKN; angka ini disalin manual dari rilis resmi. Dicek ulang 19 Des 2026 pagi: rilis resmi terbaru memang masih snapshot 18 Des 09.00 WIB (rilis 19 Des hanya imbauan penutupan pendaftaran 21 Des 23.59 WIB).
+- **Sumber pelamar & submit** — infografis resmi BKN di Instagram [@bkngoidofficial](https://www.instagram.com/bkngoidofficial/), snapshot 19 Des 2026 12.30 WIB. Tidak ada API/endpoint statistik pelamar publik di portal BKN; angka ini disalin manual dari rilis resmi. Rilis 19 Des 12.30 WIB adalah data terbaru yang tersedia saat pembaruan ini (belum ada rilis 20 Des).
 - **Sumber kebutuhan** — API formasi resmi SSCASN (event *Seleksi CASN Nasional 2026*, hanya CPNS), dijumlahkan per instansi.
 - **Definisi** — `rasio pelamar = pelamar ÷ kebutuhan`; `rasio submit = submit ÷ kebutuhan`; keduanya dibulatkan 1 desimal. `% submit = submit ÷ pelamar`.
-- **Kategori keketatan (klasifikasi situs ini, bukan resmi BKN)** — dihitung dari rasio submit yang sudah dibulatkan 1 desimal: **Longgar 0–4,9** (4 instansi), **Moderat 5,0–14,9** (5), **Ketat 15,0–29,9** (7), **Sangat ketat ≥ 30,0** (7).
+- **Kategori keketatan (klasifikasi situs ini, bukan resmi BKN)** — dihitung dari rasio submit yang sudah dibulatkan 1 desimal: **Longgar 0–4,9** (3 instansi), **Moderat 5,0–14,9** (4), **Ketat 15,0–29,9** (8), **Sangat ketat ≥ 30,0** (8).
 - **Tidak ada data pelamar per formasi/jabatan** — BKN belum merilisnya. Karena itu rasio resmi hanya tersedia per instansi; kalkulator di `/rasio-pelamar/` memakai angka yang kamu masukkan sendiri.
 - **Kemenpora** tercantum di direktori instansi CPNS 2026 tetapi belum masuk rilis pelamar BKN, jadi tidak dihitung dalam total 23 instansi. Total formasi CPNS 2026 nasional 154.052; 142.954 di antaranya ada di 23 instansi tersebut.
 
@@ -62,15 +62,15 @@ BKN tidak merilis pelamar per formasi, jadi situs ini **tidak** menampilkan angk
 
 1. **Estimasi rasio relatif di dalam instansi** — untuk formasi `i` di instansi yang punya rilis BKN:
    `estimasi_i = R_instansi × (m_i / q_i) ÷ (Σm / Σq)`
-   dengan `R_instansi = submit ÷ kebutuhan` (rasio submit resmi BKN), `m_i = jumlah_jurusan`, `q_i = jumlah` (kuota), dan `Σm / Σq` = rata-rata `m/q` tertimbang kuota atas seluruh formasi S-1 Informatika di instansi tersebut (termasuk non-UMUM). Kategori memakai ambang keketatan situs ini setelah pembulatan 1 desimal. Estimasi berkisar 0,16–1.361,7 : 1 (tertinggi Kemenkum).
-2. **Pool rekomendasi** — `jenis_formasi === "UMUM"`, `jumlah >= 2`, dan estimasi (1 desimal) `< 15` → **136 formasi** di 8 instansi.
+   dengan `R_instansi = submit ÷ kebutuhan` (rasio submit resmi BKN), `m_i = jumlah_jurusan`, `q_i = jumlah` (kuota), dan `Σm / Σq` = rata-rata `m/q` tertimbang kuota atas seluruh formasi S-1 Informatika di instansi tersebut (termasuk non-UMUM). Kategori memakai ambang keketatan situs ini setelah pembulatan 1 desimal. Estimasi berkisar 0,2–1.682,8 : 1 (tertinggi Kemenkum).
+2. **Pool rekomendasi** — `jenis_formasi === "UMUM"`, `jumlah >= 2`, dan estimasi (1 desimal) `< 15` → **130 formasi** di 8 instansi.
 3. **Skor 0–100** — `40% × sKuota + 30% × sJurusan + 30% × sRasio`:
    - `sKuota = 100 × ln(1 + q) ÷ ln(1 + 632)` (anchor kuota maksimum dataset: MA RI 632)
    - `sJurusan = 100 × (ln(85) − ln(m + 1)) ÷ (ln(85) − ln(2))` (anchor jumlah jurusan dataset: minimum 1, maksimum 84)
    - `sRasio = clamp(100 × (ln(30) − ln(est)) ÷ (ln(30) − ln(0,5)), 0, 100)`
 4. **Urutan & diversitas** — skor menurun → kuota terbesar → jurusan tersedikit → estimasi terkecil → nama jabatan A–Z → id. Diambil berurutan dengan batas **maks 5 per (instansi + nama jabatan)** dan **maks 8 per instansi** sampai 30 formasi.
 
-Hasil terverifikasi: **30 formasi · 1.040 kursi · 8 instansi** (Kemendiktisaintek 7, BGN 6, Kemenhut 5, BPS 4, Kemenimipas 4, Kemendikdasmen 2, MA RI 1, Kejaksaan RI 1); estimasi 0,2–12,9 : 1; kuota 2–632; 10 formasi berkuota ≥ 10; 14 masuk tier `< 10`, 25 `< 20`, 26 `< 30`. Tiga teratas: MA RI *Penata Kelola Sistem dan Teknologi Informasi* (632 kursi, estimasi 5,1, skor 72,9), Kejaksaan RI *Sandiman Ahli Pertama* (226 kursi, estimasi 1,3, skor 70,8), Kemendiktisaintek *Analis Kerja Sama Ahli Pertama* (10 kursi, 5 jurusan, estimasi 0,2, skor 66,1).
+Hasil terverifikasi pada data BKN 19 Des 2026 12.30 WIB: **30 formasi · 1.056 kursi · 8 instansi** (Kemendiktisaintek 8, BGN 6, Kemenhut 5, BPS 5, Kemendikdasmen 2, Kemenimipas 2, MA RI 1, Kejaksaan RI 1); estimasi 0,2–12,9 : 1; kuota 2–632; 11 formasi berkuota ≥ 10; 12 masuk tier `< 10`, 23 `< 20`, 24 `< 30`. Tiga teratas: MA RI *Penata Kelola Sistem dan Teknologi Informasi* (632 kursi, estimasi 6,9, skor 70,7), Kejaksaan RI *Sandiman Ahli Pertama* (226 kursi, estimasi 1,9, skor 68,4), Kemendiktisaintek *Analis Kerja Sama Ahli Pertama* (10 kursi, 5 jurusan, estimasi 0,2, skor 66,1).
 
 > Estimasi dan skor adalah alat bantu membandingkan formasi secara relatif, bukan peluang lulus dan bukan data resmi BKN.
 
@@ -148,7 +148,7 @@ Data resmi dapat berubah. Setelah scrape ulang:
 - 2 persyaratan tambahan untuk formasi Penyandang Disabilitas (Surat Keterangan Disabilitas dari dokter fasilitas kesehatan pemerintah dan tautan video disabilitas) diambil dari panduan UI resmi SSCASN dan ditandai `tambahan: true`.
 - Halaman beranda sengaja tidak mengirim daftar jurusan ke explorer (payload lebih ringan); pencarian jurusan dan tampilan chip jurusan ada di halaman fokus dan halaman detail.
 - Gaji yang ditampilkan adalah rentang `penghasilan_min`–`penghasilan_max` sesuai data formasi, bukan jaminan take-home pay.
-- Angka pelamar/submit di `/rasio-pelamar/` adalah **salinan statis** dari rilis resmi BKN 18 Des 2026 09.00 WIB, bukan data live. Pendaftaran CPNS 2026 masih berjalan sampai 21 Des 2026, jadi angka terbaru bisa berbeda.
+- Angka pelamar/submit di `/rasio-pelamar/` adalah **salinan statis** dari rilis resmi BKN 19 Des 2026 12.30 WIB, bukan data live. Pendaftaran CPNS 2026 masih berjalan sampai 21 Des 2026, jadi angka terbaru bisa berbeda.
 - Rasio instansi **bukan peluang lulus** dan **bukan persaingan satu formasi/jabatan** — BKN tidak merilis jumlah pelamar per formasi. Kategori keketatan (Longgar/Moderat/Ketat/Sangat ketat), estimasi rasio per formasi, dan skor rekomendasi adalah model/klasifikasi situs ini, bukan ketentuan resmi BKN.
-- Rincian pelamar/submit per instansi dan 9 snapshot riwayat disimpan di `data/statistik-pelamar-cpns-2026.json`; jumlah per instansi per tanggal sudah dicocokkan dengan total nasional tiap rilis oleh `npm run verify:data`.
+- Rincian pelamar/submit per instansi dan 10 snapshot riwayat disimpan di `data/statistik-pelamar-cpns-2026.json`; jumlah per instansi per tanggal sudah dicocokkan dengan total nasional tiap rilis oleh `npm run verify:data`.
 - Satu anomali sumber dicatat apa adanya: submit BSSN pada rilis 4 Des 2026 (1.426) lebih rendah dari rilis 1 Des 2026 (1.686) — kemungkinan koreksi data BKN; tidak diubah.
