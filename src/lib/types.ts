@@ -183,6 +183,14 @@ export type StatistikPelamar = {
   };
   instansi: StatistikInstansi[];
   riwayat: StatistikRiwayat[];
+  jadwal: {
+    pendaftaran_tutup: string;
+    label: string;
+    catatan: string;
+    hasil_seleksi_administrasi: string;
+    catatan_hasil: string;
+    sumber_url: string;
+  };
   belum_ada_data: Array<{ nama: string; singkat: string; catatan: string }>;
   konteks: {
     total_formasi_cpns_nasional_2026: number;

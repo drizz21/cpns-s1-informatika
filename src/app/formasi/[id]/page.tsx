@@ -42,6 +42,8 @@ import {
   kategoriDotClass,
 } from "@/lib/format";
 
+const PSTI_MA_RI_ID = "71048d33-626f-4f08-a5a0-8adad177fdb1";
+
 export const dynamicParams = false;
 
 export function generateStaticParams() {
@@ -615,6 +617,26 @@ export default async function FormasiDetailPage({ params }: PageProps) {
                   Hitung rasio formasi ini
                   <ArrowUpRight size={13} aria-hidden="true" />
                 </Link>
+                {formasi.id === PSTI_MA_RI_ID ? (
+                  <Link
+                    href="/pantau/psti-ma-ri/"
+                    className="group mt-4 flex items-center justify-between gap-3 rounded-2xl bg-lime p-3.5 text-ink transition-colors hover:bg-lime-soft"
+                  >
+                    <span>
+                      <span className="block font-mono text-[8px] font-bold uppercase tracking-[0.14em] text-ink/60">
+                        Segmen khusus
+                      </span>
+                      <span className="mt-1 block text-[13px] font-extrabold leading-snug">
+                        Pantau pelamar &amp; submit formasi ini
+                      </span>
+                    </span>
+                    <ArrowUpRight
+                      size={16}
+                      className="shrink-0 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                      aria-hidden="true"
+                    />
+                  </Link>
+                ) : null}
               </section>
             ) : null}
 

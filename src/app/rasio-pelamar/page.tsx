@@ -16,12 +16,12 @@ import {
 export const metadata: Metadata = {
   title: "Rasio Pelamar CPNS 2026 per Instansi + Kalkulator Keketatan",
   description:
-    "Rasio pelamar dan submit CPNS 2026 di 23 instansi dari data resmi BKN per 19 Desember 2026 pukul 12.30 WIB: 2.521.247 pelamar, 1.691.797 submit, 142.954 kursi. Lengkap dengan kalkulator keketatan dan riwayat rilis BKN.",
+    "Rasio pelamar dan submit CPNS 2026 di 23 instansi dari data resmi BKN per 21 Desember 2026 pukul 08.00 WIB: 3.217.145 pelamar, 2.577.727 submit, 142.954 kursi. Pendaftaran diperpanjang ke 27 Desember 2026. Lengkap dengan kalkulator keketatan dan riwayat rilis BKN.",
   alternates: { canonical: "/rasio-pelamar/" },
   openGraph: {
     title: "Seberapa Ketat CPNS 2026? Rasio Pelamar per Instansi",
     description:
-      "Data resmi BKN 19 Desember 2026: 2.521.247 pelamar, 1.691.797 submit, 142.954 kursi di 23 instansi. Bandingkan rasio dan hitung keketatan formasi pilihanmu.",
+      "Data resmi BKN 21 Desember 2026 08.00 WIB: 3.217.145 pelamar, 2.577.727 submit, 142.954 kursi di 23 instansi. Bandingkan rasio dan hitung keketatan formasi pilihanmu.",
     type: "article",
   },
 };

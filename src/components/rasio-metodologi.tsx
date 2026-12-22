@@ -201,7 +201,8 @@ export function RasioMetodologi({ data }: { data: StatistikPelamar }) {
                       Data statis, bukan real-time.
                     </strong>{" "}
                     Angka diambil dari rilis {data.snapshot.label}. Pendaftaran
-                    CPNS 2026 masih berjalan, jadi angka terbaru bisa berbeda.
+                    CPNS 2026 masih berjalan (diperpanjang sampai 27 Desember 2026
+                    23.59 WIB), jadi angka terbaru bisa berbeda.
                   </span>
                 </li>
                 <li className="flex gap-2.5">

@@ -14,6 +14,7 @@ export function SiteHeader({ fokusCount }: { fokusCount: number }) {
   const isFokus = pathname.startsWith("/s1-informatika");
   const isRasio = pathname.startsWith("/rasio-pelamar");
   const isRekomendasi = pathname.startsWith("/rekomendasi");
+  const isPantau = pathname.startsWith("/pantau");
 
   const linkClass = (active: boolean) =>
     [
@@ -76,7 +77,13 @@ export function SiteHeader({ fokusCount }: { fokusCount: number }) {
           <Link href="/rasio-pelamar/" className={linkClass(isRasio)}>
             Rasio Pelamar
           </Link>
-          <Link href="/#metodologi" className={linkClass(false)}>
+          <Link href="/pantau/psti-ma-ri/" className={linkClass(isPantau)}>
+            Pantau MA RI
+          </Link>
+          <Link
+            href="/#metodologi"
+            className={`${linkClass(false)} hidden xl:inline-flex`}
+          >
             Cara Baca Data
           </Link>
         </nav>
@@ -170,6 +177,19 @@ export function SiteHeader({ fokusCount }: { fokusCount: number }) {
               ].join(" ")}
             >
               Rasio Pelamar &amp; Kalkulator
+            </Link>
+            <Link
+              href="/pantau/psti-ma-ri/"
+              onClick={() => setOpen(false)}
+              className={[
+                "flex items-center justify-between rounded-xl px-4 py-3 text-sm font-bold transition-colors",
+                isPantau ? "bg-ink text-cream" : "text-ink hover:bg-cream",
+              ].join(" ")}
+            >
+              Pantau Formasi MA RI
+              <span className="rounded-full bg-lime px-2 py-0.5 font-mono text-[10px] font-bold text-ink">
+                632
+              </span>
             </Link>
             <Link
               href="/#metodologi"

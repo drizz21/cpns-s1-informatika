@@ -63,17 +63,30 @@ export function HomeRasioTeaser({
                 riwayat rilis BKN, plus kalkulator untuk menghitung keketatan
                 formasi pilihanmu.
               </p>
-              <Link
-                href="/rasio-pelamar/"
-                className="group mt-5 inline-flex h-11 items-center gap-2 rounded-full bg-lime px-5 text-xs font-bold text-ink transition-colors hover:bg-lime-soft"
-              >
-                Buka rasio pelamar &amp; kalkulator
-                <ArrowUpRight
-                  size={14}
-                  aria-hidden="true"
-                  className="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-                />
-              </Link>
+              <div className="mt-5 flex flex-col gap-2.5 sm:flex-row sm:flex-wrap sm:items-center">
+                <Link
+                  href="/rasio-pelamar/"
+                  className="group inline-flex h-11 items-center justify-center gap-2 rounded-full bg-lime px-5 text-xs font-bold text-ink transition-colors hover:bg-lime-soft"
+                >
+                  Buka rasio pelamar &amp; kalkulator
+                  <ArrowUpRight
+                    size={14}
+                    aria-hidden="true"
+                    className="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                  />
+                </Link>
+                <Link
+                  href="/pantau/psti-ma-ri/"
+                  className="group inline-flex h-11 items-center justify-center gap-2 rounded-full border border-cream/20 bg-cream/[0.04] px-5 text-xs font-bold text-cream transition-colors hover:border-cream/40 hover:bg-cream/10"
+                >
+                  Pantau formasi MA RI · 632 kursi
+                  <ArrowUpRight
+                    size={14}
+                    aria-hidden="true"
+                    className="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                  />
+                </Link>
+              </div>
             </div>
 
             <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">

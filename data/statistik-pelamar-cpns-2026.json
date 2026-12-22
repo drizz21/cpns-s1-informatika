@@ -9,12 +9,12 @@
     "kebutuhan_nama": "Portal rekrutmen BKN (SSCASN) — event Seleksi CASN Nasional 2026, jenis pengadaan CPNS",
     "api_formasi": "https://api-rekrutmen.bkn.go.id/portal/api/spf/01a1f6d0-b9de-7098-8ffc-ea929f5ad285",
     "portal": "https://sscasn.bkn.go.id/daftar-formasi",
-    "catatan": "BKN merilis jumlah pelamar dan submit per instansi lewat infografis media sosial resmi, bukan lewat API. API portal rekrutmen hanya menyediakan data formasi/kebutuhan. Angka di berkas ini adalah salinan statis dari rilis 19 Desember 2026 pukul 12.30 WIB, bukan data live."
+    "catatan": "BKN merilis jumlah pelamar dan submit per instansi lewat infografis media sosial resmi, bukan lewat API. API portal rekrutmen hanya menyediakan data formasi/kebutuhan. Angka di berkas ini adalah salinan statis dari rilis 21 Desember 2026 pukul 08.00 WIB, bukan data live."
   },
   "snapshot": {
-    "waktu": "2026-12-19T12:30:00+07:00",
-    "label": "19 Desember 2026, 12.30 WIB",
-    "catatan": "Rilis BKN terbaru yang tersedia saat data disusun. Pendaftaran CPNS 2026 ditutup 21 Desember 2026 pukul 23.59 WIB, sehingga angka bisa berubah."
+    "waktu": "2026-12-21T08:00:00+07:00",
+    "label": "21 Desember 2026, 08.00 WIB",
+    "catatan": "Rilis BKN terbaru yang tersedia saat data disusun (belum ada rilis 22 Desember 2026). Pendaftaran CPNS 2026 diperpanjang hingga 27 Desember 2026 pukul 23.59 WIB, sehingga angka bisa berubah."
   },
   "definisi": {
     "pelamar": "Orang yang sudah memilih formasi di portal SSCASN, termasuk yang belum menuntaskan pendaftaran.",
@@ -59,16 +59,16 @@
   },
   "ringkasan": {
     "instansi": 23,
-    "pelamar": 2521247,
-    "submit": 1691797,
+    "pelamar": 3217145,
+    "submit": 2577727,
     "kebutuhan": 142954
   },
   "instansi": [
     {
       "nama": "Kementerian Kehutanan",
       "singkat": "Kemenhut",
-      "pelamar": 394015,
-      "submit": 264523,
+      "pelamar": 509039,
+      "submit": 404983,
       "kebutuhan": 70000,
       "riwayat": [
         {
@@ -120,14 +120,19 @@
           "tanggal": "2026-12-19T12:30:00+07:00",
           "pelamar": 394015,
           "submit": 264523
+        },
+        {
+          "tanggal": "2026-12-21T08:00:00+07:00",
+          "pelamar": 509039,
+          "submit": 404983
         }
       ]
     },
     {
       "nama": "Kementerian Imigrasi dan Pemasyarakatan",
       "singkat": "Kemenimipas",
-      "pelamar": 329504,
-      "submit": 221529,
+      "pelamar": 420836,
+      "submit": 334189,
       "kebutuhan": 10629,
       "riwayat": [
         {
@@ -179,14 +184,19 @@
           "tanggal": "2026-12-19T12:30:00+07:00",
           "pelamar": 329504,
           "submit": 221529
+        },
+        {
+          "tanggal": "2026-12-21T08:00:00+07:00",
+          "pelamar": 420836,
+          "submit": 334189
         }
       ]
     },
     {
       "nama": "Kementerian Hukum",
       "singkat": "Kemenkum",
-      "pelamar": 231293,
-      "submit": 163699,
+      "pelamar": 295232,
+      "submit": 243631,
       "kebutuhan": 1297,
       "riwayat": [
         {
@@ -238,14 +248,19 @@
           "tanggal": "2026-12-19T12:30:00+07:00",
           "pelamar": 231293,
           "submit": 163699
+        },
+        {
+          "tanggal": "2026-12-21T08:00:00+07:00",
+          "pelamar": 295232,
+          "submit": 243631
         }
       ]
     },
     {
       "nama": "Badan Pusat Statistik",
       "singkat": "BPS",
-      "pelamar": 231666,
-      "submit": 165962,
+      "pelamar": 301571,
+      "submit": 258227,
       "kebutuhan": 7285,
       "riwayat": [
         {
@@ -297,14 +312,19 @@
           "tanggal": "2026-12-19T12:30:00+07:00",
           "pelamar": 231666,
           "submit": 165962
+        },
+        {
+          "tanggal": "2026-12-21T08:00:00+07:00",
+          "pelamar": 301571,
+          "submit": 258227
         }
       ]
     },
     {
       "nama": "Kementerian Hak Asasi Manusia",
       "singkat": "Kemenham",
-      "pelamar": 166232,
-      "submit": 115044,
+      "pelamar": 207855,
+      "submit": 166041,
       "kebutuhan": 1000,
       "riwayat": [
         {
@@ -356,14 +376,19 @@
           "tanggal": "2026-12-19T12:30:00+07:00",
           "pelamar": 166232,
           "submit": 115044
+        },
+        {
+          "tanggal": "2026-12-21T08:00:00+07:00",
+          "pelamar": 207855,
+          "submit": 166041
         }
       ]
     },
     {
       "nama": "Kementerian Pertanian",
       "singkat": "Kementan",
-      "pelamar": 152017,
-      "submit": 106164,
+      "pelamar": 196817,
+      "submit": 163054,
       "kebutuhan": 2364,
       "riwayat": [
         {
@@ -415,14 +440,19 @@
           "tanggal": "2026-12-19T12:30:00+07:00",
           "pelamar": 152017,
           "submit": 106164
+        },
+        {
+          "tanggal": "2026-12-21T08:00:00+07:00",
+          "pelamar": 196817,
+          "submit": 163054
         }
       ]
     },
     {
       "nama": "Kementerian Pendidikan Dasar dan Menengah",
       "singkat": "Kemendikdasmen",
-      "pelamar": 118945,
-      "submit": 73090,
+      "pelamar": 151809,
+      "submit": 115898,
       "kebutuhan": 3187,
       "riwayat": [
         {
@@ -474,14 +504,19 @@
           "tanggal": "2026-12-19T12:30:00+07:00",
           "pelamar": 118945,
           "submit": 73090
+        },
+        {
+          "tanggal": "2026-12-21T08:00:00+07:00",
+          "pelamar": 151809,
+          "submit": 115898
         }
       ]
     },
     {
       "nama": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
       "singkat": "Kemdiktisaintek",
-      "pelamar": 112074,
-      "submit": 76250,
+      "pelamar": 150168,
+      "submit": 127487,
       "kebutuhan": 10456,
       "riwayat": [
         {
@@ -523,14 +558,19 @@
           "tanggal": "2026-12-19T12:30:00+07:00",
           "pelamar": 112074,
           "submit": 76250
+        },
+        {
+          "tanggal": "2026-12-21T08:00:00+07:00",
+          "pelamar": 150168,
+          "submit": 127487
         }
       ]
     },
     {
       "nama": "Badan Pengawasan Keuangan dan Pembangunan",
       "singkat": "BPKP",
-      "pelamar": 103308,
-      "submit": 71349,
+      "pelamar": 133858,
+      "submit": 109389,
       "kebutuhan": 2007,
       "riwayat": [
         {
@@ -582,14 +622,19 @@
           "tanggal": "2026-12-19T12:30:00+07:00",
           "pelamar": 103308,
           "submit": 71349
+        },
+        {
+          "tanggal": "2026-12-21T08:00:00+07:00",
+          "pelamar": 133858,
+          "submit": 109389
         }
       ]
     },
     {
       "nama": "Badan Gizi Nasional",
       "singkat": "BGN",
-      "pelamar": 101889,
-      "submit": 63719,
+      "pelamar": 133203,
+      "submit": 102870,
       "kebutuhan": 1618,
       "riwayat": [
         {
@@ -641,14 +686,19 @@
           "tanggal": "2026-12-19T12:30:00+07:00",
           "pelamar": 101889,
           "submit": 63719
+        },
+        {
+          "tanggal": "2026-12-21T08:00:00+07:00",
+          "pelamar": 133203,
+          "submit": 102870
         }
       ]
     },
     {
       "nama": "Mahkamah Agung RI",
       "singkat": "MA RI",
-      "pelamar": 95058,
-      "submit": 53948,
+      "pelamar": 109620,
+      "submit": 74460,
       "kebutuhan": 4430,
       "riwayat": [
         {
@@ -700,14 +750,19 @@
           "tanggal": "2026-12-19T12:30:00+07:00",
           "pelamar": 95058,
           "submit": 53948
+        },
+        {
+          "tanggal": "2026-12-21T08:00:00+07:00",
+          "pelamar": 109620,
+          "submit": 74460
         }
       ]
     },
     {
       "nama": "Kementerian Koperasi",
       "singkat": "Kemenkop",
-      "pelamar": 76692,
-      "submit": 52714,
+      "pelamar": 98698,
+      "submit": 79411,
       "kebutuhan": 986,
       "riwayat": [
         {
@@ -759,14 +814,19 @@
           "tanggal": "2026-12-19T12:30:00+07:00",
           "pelamar": 76692,
           "submit": 52714
+        },
+        {
+          "tanggal": "2026-12-21T08:00:00+07:00",
+          "pelamar": 98698,
+          "submit": 79411
         }
       ]
     },
     {
       "nama": "Kementerian Kelautan dan Perikanan",
       "singkat": "KKP",
-      "pelamar": 75920,
-      "submit": 53150,
+      "pelamar": 99350,
+      "submit": 83464,
       "kebutuhan": 2132,
       "riwayat": [
         {
@@ -818,14 +878,19 @@
           "tanggal": "2026-12-19T12:30:00+07:00",
           "pelamar": 75920,
           "submit": 53150
+        },
+        {
+          "tanggal": "2026-12-21T08:00:00+07:00",
+          "pelamar": 99350,
+          "submit": 83464
         }
       ]
     },
     {
       "nama": "Kementerian Kesehatan",
       "singkat": "Kemenkes",
-      "pelamar": 63070,
-      "submit": 42907,
+      "pelamar": 78222,
+      "submit": 64168,
       "kebutuhan": 12612,
       "riwayat": [
         {
@@ -877,14 +942,19 @@
           "tanggal": "2026-12-19T12:30:00+07:00",
           "pelamar": 63070,
           "submit": 42907
+        },
+        {
+          "tanggal": "2026-12-21T08:00:00+07:00",
+          "pelamar": 78222,
+          "submit": 64168
         }
       ]
     },
     {
       "nama": "Badan Pemeriksa Keuangan",
       "singkat": "BPK",
-      "pelamar": 60530,
-      "submit": 37613,
+      "pelamar": 75365,
+      "submit": 57324,
       "kebutuhan": 952,
       "riwayat": [
         {
@@ -936,14 +1006,19 @@
           "tanggal": "2026-12-19T12:30:00+07:00",
           "pelamar": 60530,
           "submit": 37613
+        },
+        {
+          "tanggal": "2026-12-21T08:00:00+07:00",
+          "pelamar": 75365,
+          "submit": 57324
         }
       ]
     },
     {
       "nama": "Kementerian Keuangan",
       "singkat": "Kemenkeu",
-      "pelamar": 57457,
-      "submit": 39033,
+      "pelamar": 75675,
+      "submit": 61588,
       "kebutuhan": 1915,
       "riwayat": [
         {
@@ -995,14 +1070,19 @@
           "tanggal": "2026-12-19T12:30:00+07:00",
           "pelamar": 57457,
           "submit": 39033
+        },
+        {
+          "tanggal": "2026-12-21T08:00:00+07:00",
+          "pelamar": 75675,
+          "submit": 61588
         }
       ]
     },
     {
       "nama": "Kementerian Agama",
       "singkat": "Kemenag",
-      "pelamar": 43523,
-      "submit": 32840,
+      "pelamar": 52428,
+      "submit": 46815,
       "kebutuhan": 5840,
       "riwayat": [
         {
@@ -1054,14 +1134,19 @@
           "tanggal": "2026-12-19T12:30:00+07:00",
           "pelamar": 43523,
           "submit": 32840
+        },
+        {
+          "tanggal": "2026-12-21T08:00:00+07:00",
+          "pelamar": 52428,
+          "submit": 46815
         }
       ]
     },
     {
       "nama": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional",
       "singkat": "Kemendukbangga",
-      "pelamar": 32252,
-      "submit": 22031,
+      "pelamar": 40262,
+      "submit": 33594,
       "kebutuhan": 1049,
       "riwayat": [
         {
@@ -1113,14 +1198,19 @@
           "tanggal": "2026-12-19T12:30:00+07:00",
           "pelamar": 32252,
           "submit": 22031
+        },
+        {
+          "tanggal": "2026-12-21T08:00:00+07:00",
+          "pelamar": 40262,
+          "submit": 33594
         }
       ]
     },
     {
       "nama": "Badan Siber dan Sandi Negara",
       "singkat": "BSSN",
-      "pelamar": 23968,
-      "submit": 7641,
+      "pelamar": 25993,
+      "submit": 10127,
       "kebutuhan": 200,
       "riwayat": [
         {
@@ -1172,14 +1262,19 @@
           "tanggal": "2026-12-19T12:30:00+07:00",
           "pelamar": 23968,
           "submit": 7641
+        },
+        {
+          "tanggal": "2026-12-21T08:00:00+07:00",
+          "pelamar": 25993,
+          "submit": 10127
         }
       ]
     },
     {
       "nama": "Kepolisian Negara Republik Indonesia",
       "singkat": "Polri",
-      "pelamar": 20804,
-      "submit": 11995,
+      "pelamar": 23757,
+      "submit": 15541,
       "kebutuhan": 750,
       "riwayat": [
         {
@@ -1231,14 +1326,19 @@
           "tanggal": "2026-12-19T12:30:00+07:00",
           "pelamar": 20804,
           "submit": 11995
+        },
+        {
+          "tanggal": "2026-12-21T08:00:00+07:00",
+          "pelamar": 23757,
+          "submit": 15541
         }
       ]
     },
     {
       "nama": "Kejaksaan Republik Indonesia",
       "singkat": "Kejaksaan RI",
-      "pelamar": 13124,
-      "submit": 8096,
+      "pelamar": 15149,
+      "submit": 11555,
       "kebutuhan": 1660,
       "riwayat": [
         {
@@ -1290,14 +1390,19 @@
           "tanggal": "2026-12-19T12:30:00+07:00",
           "pelamar": 13124,
           "submit": 8096
+        },
+        {
+          "tanggal": "2026-12-21T08:00:00+07:00",
+          "pelamar": 15149,
+          "submit": 11555
         }
       ]
     },
     {
       "nama": "Kementerian Luar Negeri",
       "singkat": "Kemenlu",
-      "pelamar": 10119,
-      "submit": 5699,
+      "pelamar": 13101,
+      "submit": 9943,
       "kebutuhan": 285,
       "riwayat": [
         {
@@ -1349,14 +1454,19 @@
           "tanggal": "2026-12-19T12:30:00+07:00",
           "pelamar": 10119,
           "submit": 5699
+        },
+        {
+          "tanggal": "2026-12-21T08:00:00+07:00",
+          "pelamar": 13101,
+          "submit": 9943
         }
       ]
     },
     {
       "nama": "Badan Intelijen Negara",
       "singkat": "BIN",
-      "pelamar": 7787,
-      "submit": 2801,
+      "pelamar": 9137,
+      "submit": 3968,
       "kebutuhan": 300,
       "riwayat": [
         {
@@ -1408,6 +1518,11 @@
           "tanggal": "2026-12-19T12:30:00+07:00",
           "pelamar": 7787,
           "submit": 2801
+        },
+        {
+          "tanggal": "2026-12-21T08:00:00+07:00",
+          "pelamar": 9137,
+          "submit": 3968
         }
       ]
     }
@@ -1482,6 +1597,13 @@
       "instansi": 23,
       "pelamar": 2521247,
       "submit": 1691797
+    },
+    {
+      "tanggal": "2026-12-21T08:00:00+07:00",
+      "label": "21 Des 2026, 08.00 WIB",
+      "instansi": 23,
+      "pelamar": 3217145,
+      "submit": 2577727
     }
   ],
   "tautan_pendukung": [
@@ -1502,11 +1624,19 @@
     {
       "nama": "Kementerian Pemuda dan Olahraga",
       "singkat": "Kemenpora",
-      "catatan": "Tercantum di direktori instansi CPNS 2026, tetapi belum muncul dalam rilis jumlah pelamar BKN per 19 Desember 2026. Tidak dihitung dalam total 23 instansi."
+      "catatan": "Tercantum di direktori instansi CPNS 2026, tetapi belum muncul dalam rilis jumlah pelamar BKN per 21 Desember 2026. Tidak dihitung dalam total 23 instansi."
     }
   ],
   "konteks": {
     "total_formasi_cpns_nasional_2026": 154052,
     "catatan": "Total formasi CPNS 2026 nasional 154.052 (seluruhnya instansi pusat). Angka kebutuhan 142.954 pada berkas ini hanya mencakup 23 instansi yang tercantum dalam rilis pelamar BKN; sisanya berada di instansi yang belum masuk rilis, termasuk Kemenpora."
+  },
+  "jadwal": {
+    "pendaftaran_tutup": "2026-12-27T23:59:00+07:00",
+    "label": "27 Desember 2026, 23.59 WIB",
+    "catatan": "Pendaftaran CPNS 2026 diperpanjang dari 21 Desember 2026 menjadi 27 Desember 2026 pukul 23.59 WIB melalui Surat Kepala BKN Nomor 9002/B-KS.04.01/SD/K/2026 tanggal 21 Desember 2026.",
+    "hasil_seleksi_administrasi": "5-8 Januari 2027",
+    "catatan_hasil": "Jadwal pengumuman hasil seleksi administrasi di SSCASN masih 5-8 Januari 2027; jadwal tahapan lanjutan belum diumumkan.",
+    "sumber_url": "https://www.instagram.com/p/DhNEoM0T-u3/"
   }
 }

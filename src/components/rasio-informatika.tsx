@@ -233,8 +233,19 @@ export function RasioInformatika({
 
               <div className="mt-5 flex flex-col gap-2.5">
                 <Link
-                  href="/rekomendasi/"
+                  href="/pantau/psti-ma-ri/"
                   className="group inline-flex h-11 items-center justify-between gap-2 rounded-full bg-lime px-4 text-xs font-bold text-ink transition-colors hover:bg-lime-soft"
+                >
+                  Pantau formasi PSTI MA RI · 632 kursi
+                  <ArrowUpRight
+                    size={14}
+                    aria-hidden="true"
+                    className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                  />
+                </Link>
+                <Link
+                  href="/rekomendasi/"
+                  className="group inline-flex h-11 items-center justify-between gap-2 rounded-full bg-ink px-4 text-xs font-bold text-cream transition-colors hover:bg-forest-light"
                 >
                   Lihat 30 formasi rekomendasi
                   <ArrowUpRight
@@ -245,7 +256,7 @@ export function RasioInformatika({
                 </Link>
                 <Link
                   href="/s1-informatika/"
-                  className="group inline-flex h-11 items-center justify-between gap-2 rounded-full bg-ink px-4 text-xs font-bold text-cream transition-colors hover:bg-forest-light"
+                  className="group inline-flex h-11 items-center justify-between gap-2 rounded-full border border-ink/15 bg-cream/70 px-4 text-xs font-bold text-ink transition-colors hover:border-ink/35 hover:bg-cream"
                 >
                   Buka halaman fokus jurusan
                   <ArrowUpRight

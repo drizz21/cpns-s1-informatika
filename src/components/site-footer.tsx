@@ -94,6 +94,17 @@ export function SiteFooter() {
                 </Link>
               </li>
               <li>
+                <Link
+                  href="/pantau/psti-ma-ri/"
+                  className="underline-sweep inline-flex items-center gap-2"
+                >
+                  Pantau formasi PSTI MA RI
+                  <span className="rounded-full bg-cream/10 px-2 py-0.5 font-mono text-[10px] text-cream/70">
+                    632
+                  </span>
+                </Link>
+              </li>
+              <li>
                 <Link href="/#metodologi" className="underline-sweep">
                   Cara baca data
                 </Link>
