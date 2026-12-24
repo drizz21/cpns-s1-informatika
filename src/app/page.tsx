@@ -16,12 +16,14 @@ import {
 } from "@/lib/data";
 import { formatNumber } from "@/lib/format";
 
-export const metadata: Metadata = {
-  title: "526 Formasi CPNS 2026 untuk S-1 Informatika — Data Resmi SSCASN",
-  description:
-    "Jelajahi 526 formasi CPNS 2026 yang menerima S-1 INFORMATIKA dari data resmi SSCASN BKN. Filter instansi, jenis formasi, dan tier jurusan (< 10, < 20, < 30); 54 formasi fokus < 10 jurusan, 2 formasi khusus S-1 Informatika, dan 30 formasi rekomendasi pilihan.",
-  alternates: { canonical: "/" },
-};
+export function generateMetadata(): Metadata {
+  const { ringkasan } = getRekomendasiFormasi();
+  return {
+    title: "526 Formasi CPNS 2026 untuk S-1 Informatika - Data Resmi SSCASN",
+    description: `Jelajahi 526 formasi CPNS 2026 yang menerima S-1 INFORMATIKA dari data resmi SSCASN BKN. Filter instansi, jenis formasi, dan tier jurusan (< 10, < 20, < 30); 54 formasi fokus < 10 jurusan, 2 formasi khusus S-1 Informatika, dan ${ringkasan.total} formasi rekomendasi pilihan.`,
+    alternates: { canonical: "/" },
+  };
+}
 
 export default function HomePage() {
   const { meta } = getDataset();

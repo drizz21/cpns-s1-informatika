@@ -11,18 +11,19 @@ import {
 } from "@/lib/data";
 import { formatNumber, formatTanggalWaktu } from "@/lib/format";
 
-export const metadata: Metadata = {
-  title: "30 Formasi Rekomendasi S-1 Informatika — Kuota Besar, Jurusan Sedikit",
-  description:
-    "30 formasi CPNS 2026 pilihan untuk S-1 Informatika: formasi Umum, kuota minimal 2 kursi, estimasi rasio di bawah 15 : 1, skor 40% kuota + 30% jurusan + 30% estimasi rasio. Total 1.041 kursi di 7 instansi. Skor dan estimasi adalah model situs ini, bukan data resmi BKN.",
-  alternates: { canonical: "/rekomendasi/" },
-  openGraph: {
-    title: "30 Formasi Rekomendasi CPNS 2026 untuk S-1 Informatika",
-    description:
-      "Kuota besar, pilihan jurusan sedikit, estimasi rasio di bawah 15 : 1. 30 formasi pilihan dari 526 formasi S-1 Informatika dengan skor dan metodologi terbuka.",
-    type: "article",
-  },
-};
+export function generateMetadata(): Metadata {
+  const { ringkasan } = getRekomendasiFormasi();
+  return {
+    title: `${ringkasan.total} Formasi Rekomendasi S-1 Informatika - Kuota Besar, Jurusan Sedikit`,
+    description: `${ringkasan.total} formasi CPNS 2026 pilihan untuk S-1 Informatika: formasi Umum, kuota minimal 2 kursi, estimasi rasio di bawah 15 : 1, skor 40% kuota + 30% jurusan + 30% estimasi rasio. Total ${formatNumber(ringkasan.kursi)} kursi di ${ringkasan.instansi} instansi. Skor dan estimasi adalah model situs ini, bukan data resmi BKN.`,
+    alternates: { canonical: "/rekomendasi/" },
+    openGraph: {
+      title: `${ringkasan.total} Formasi Rekomendasi CPNS 2026 untuk S-1 Informatika`,
+      description: `Kuota besar, pilihan jurusan sedikit, estimasi rasio di bawah 15 : 1. ${ringkasan.total} formasi pilihan dari 526 formasi S-1 Informatika dengan skor dan metodologi terbuka.`,
+      type: "article",
+    },
+  };
+}
 
 export default function RekomendasiPage() {
   const { meta } = getDataset();

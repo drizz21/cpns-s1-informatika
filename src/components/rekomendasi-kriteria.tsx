@@ -73,7 +73,8 @@ export function RekomendasiKriteria({
           <strong className="font-bold text-ink">
             {ringkasan.batas.maksPerInstansi} formasi
           </strong>{" "}
-          per instansi. Diambil berurutan sampai 30 terpilih.
+          per instansi. Diambil berurutan sampai 30 terpilih atau kandidat yang
+          lolos batas habis.
         </>
       ),
       catatan:

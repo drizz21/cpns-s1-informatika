@@ -290,8 +290,8 @@ if (!fs.existsSync(STATISTIK_PATH)) {
   check("schema_version statistik = 1", stat.schema_version === 1);
   check("jumlah instansi = 23", rows.length === 23, `dapat ${rows.length}`);
   check(
-    "waktu snapshot = 21 Des 2026 08.00 WIB",
-    stat.snapshot?.waktu === "2026-12-21T08:00:00+07:00",
+    "waktu snapshot = 24 Des 2026 13.15 WIB",
+    stat.snapshot?.waktu === "2026-12-24T13:15:00+07:00",
     stat.snapshot?.waktu,
   );
   check(
@@ -305,8 +305,8 @@ if (!fs.existsSync(STATISTIK_PATH)) {
   const sumPelamar = rows.reduce((sum, row) => sum + row.pelamar, 0);
   const sumSubmit = rows.reduce((sum, row) => sum + row.submit, 0);
   const sumKebutuhan = rows.reduce((sum, row) => sum + row.kebutuhan, 0);
-  check("total pelamar = 3.217.145", sumPelamar === 3217145, `dapat ${sumPelamar}`);
-  check("total submit = 2.577.727", sumSubmit === 2577727, `dapat ${sumSubmit}`);
+  check("total pelamar = 3.523.588", sumPelamar === 3523588, `dapat ${sumPelamar}`);
+  check("total submit = 3.064.348", sumSubmit === 3064348, `dapat ${sumSubmit}`);
   check("total kebutuhan = 142.954", sumKebutuhan === 142954, `dapat ${sumKebutuhan}`);
   check(
     "ringkasan berkas cocok dengan jumlah baris",
@@ -375,35 +375,35 @@ if (!fs.existsSync(STATISTIK_PATH)) {
     jumlahKategori[kode] = (jumlahKategori[kode] ?? 0) + 1;
   }
   check(
-    "sebaran kategori = longgar 0, moderat 6, ketat 2, sangat ketat 15",
+    "sebaran kategori = longgar 0, moderat 5, ketat 3, sangat ketat 15",
     (jumlahKategori.longgar ?? 0) === 0 &&
-      jumlahKategori.moderat === 6 &&
-      jumlahKategori.ketat === 2 &&
+      jumlahKategori.moderat === 5 &&
+      jumlahKategori.ketat === 3 &&
       jumlahKategori["sangat-ketat"] === 15,
     JSON.stringify(jumlahKategori),
   );
 
   // Cek beberapa angka yang dikutip langsung dari infografis BKN.
   const cari = (singkat) => rows.find((row) => row.singkat === singkat);
-  check("Kemenhut = 509.039 pelamar / 404.983 submit / 70.000 kursi", cari("Kemenhut")?.pelamar === 509039 && cari("Kemenhut")?.submit === 404983 && cari("Kemenhut")?.kebutuhan === 70000);
-  check("Kemenkum = 295.232 pelamar / 243.631 submit / 1.297 kursi", cari("Kemenkum")?.pelamar === 295232 && cari("Kemenkum")?.submit === 243631 && cari("Kemenkum")?.kebutuhan === 1297);
-  check("BGN = 133.203 pelamar / 102.870 submit / 1.618 kursi", cari("BGN")?.pelamar === 133203 && cari("BGN")?.submit === 102870 && cari("BGN")?.kebutuhan === 1618);
-  check("BIN = 9.137 pelamar / 3.968 submit / 300 kursi", cari("BIN")?.pelamar === 9137 && cari("BIN")?.submit === 3968 && cari("BIN")?.kebutuhan === 300);
-  check("MA RI = 109.620 pelamar / 74.460 submit / 4.430 kursi", cari("MA RI")?.pelamar === 109620 && cari("MA RI")?.submit === 74460 && cari("MA RI")?.kebutuhan === 4430);
+  check("Kemenhut = 565.489 pelamar / 485.746 submit / 70.000 kursi", cari("Kemenhut")?.pelamar === 565489 && cari("Kemenhut")?.submit === 485746 && cari("Kemenhut")?.kebutuhan === 70000);
+  check("Kemenkum = 322.722 pelamar / 286.242 submit / 1.297 kursi", cari("Kemenkum")?.pelamar === 322722 && cari("Kemenkum")?.submit === 286242 && cari("Kemenkum")?.kebutuhan === 1297);
+  check("BGN = 146.470 pelamar / 125.277 submit / 1.618 kursi", cari("BGN")?.pelamar === 146470 && cari("BGN")?.submit === 125277 && cari("BGN")?.kebutuhan === 1618);
+  check("BIN = 10.066 pelamar / 5.563 submit / 300 kursi", cari("BIN")?.pelamar === 10066 && cari("BIN")?.submit === 5563 && cari("BIN")?.kebutuhan === 300);
+  check("MA RI = 116.385 pelamar / 94.542 submit / 4.430 kursi", cari("MA RI")?.pelamar === 116385 && cari("MA RI")?.submit === 94542 && cari("MA RI")?.kebutuhan === 4430);
   check(
-    "rasio resmi MA RI 21 Des = 16,8 submit/kursi dan 24,7 pelamar/kursi",
-    Math.round((cari("MA RI").submit / cari("MA RI").kebutuhan) * 10) / 10 === 16.8 &&
-      Math.round((cari("MA RI").pelamar / cari("MA RI").kebutuhan) * 10) / 10 === 24.7,
+    "rasio resmi MA RI 24 Des = 21,3 submit/kursi dan 26,3 pelamar/kursi",
+    Math.round((cari("MA RI").submit / cari("MA RI").kebutuhan) * 10) / 10 === 21.3 &&
+      Math.round((cari("MA RI").pelamar / cari("MA RI").kebutuhan) * 10) / 10 === 26.3,
   );
   check(
-    "rasio resmi yang dikutip media cocok: Kemenkum 187,8 / Kemenham 166,0 / BSSN 50,6 / Kemenkes 5,1",
-    Math.round((cari("Kemenkum").submit / cari("Kemenkum").kebutuhan) * 10) / 10 === 187.8 &&
-      Math.round((cari("Kemenham").submit / cari("Kemenham").kebutuhan) * 10) / 10 === 166 &&
-      Math.round((cari("BSSN").submit / cari("BSSN").kebutuhan) * 10) / 10 === 50.6 &&
-      Math.round((cari("Kemenkes").submit / cari("Kemenkes").kebutuhan) * 10) / 10 === 5.1,
+    "rasio submit instansi: Kemenkum 220,7 / Kemenham 198,6 / BSSN 66,0 / Kemenkes 5,8",
+    Math.round((cari("Kemenkum").submit / cari("Kemenkum").kebutuhan) * 10) / 10 === 220.7 &&
+      Math.round((cari("Kemenham").submit / cari("Kemenham").kebutuhan) * 10) / 10 === 198.6 &&
+      Math.round((cari("BSSN").submit / cari("BSSN").kebutuhan) * 10) / 10 === 66 &&
+      Math.round((cari("Kemenkes").submit / cari("Kemenkes").kebutuhan) * 10) / 10 === 5.8,
   );
 
-  check("riwayat nasional 11 rilis", riwayat.length === 11, `dapat ${riwayat.length}`);
+  check("riwayat nasional 14 rilis (1-24 Des, tanpa 20 Des)", riwayat.length === 14, `dapat ${riwayat.length}`);
   check(
     "riwayat nasional naik monoton",
     riwayat.every(
@@ -413,9 +413,9 @@ if (!fs.existsSync(STATISTIK_PATH)) {
     ),
   );
   check(
-    "riwayat terakhir = snapshot 21 Des 2026 08.00 WIB (3.217.145 / 2.577.727)",
-    riwayat[riwayat.length - 1]?.pelamar === 3217145 &&
-      riwayat[riwayat.length - 1]?.submit === 2577727 &&
+    "riwayat terakhir = snapshot 24 Des 2026 13.15 WIB (3.523.588 / 3.064.348)",
+    riwayat[riwayat.length - 1]?.pelamar === 3523588 &&
+      riwayat[riwayat.length - 1]?.submit === 3064348 &&
       riwayat[riwayat.length - 1]?.tanggal === stat.snapshot?.waktu,
   );
   check(
@@ -455,7 +455,7 @@ if (!fs.existsSync(STATISTIK_PATH)) {
       acc.instansi += 1;
     }
   }
-  check("setiap instansi punya riwayat dan snapshot terakhir = angka 21 Des", riwayatLengkap);
+  check("setiap instansi punya riwayat dan snapshot terakhir = angka 24 Des", riwayatLengkap);
   check(
     "jumlah riwayat per instansi per tanggal = total nasional rilis tersebut",
     riwayat.every((row) => {
@@ -570,22 +570,22 @@ section("7. Tier jurusan, estimasi per formasi & 30 rekomendasi");
     const sandiman = estFormasi((item) => item.instansi_singkat === "Kejaksaan RI" && item.nama_jabatan === "Sandiman Ahli Pertama" && item.jumlah === 226);
     const bgnPranata = estFormasi((item) => item.instansi_singkat === "BGN" && item.nama_jabatan === "Pranata Komputer Ahli Pertama" && item.jumlah === 18);
     check(
-      "spot check estimasi: MA RI q=632 -> 9,5 | Sandiman q=226 -> 2,7 | BGN Pranata q=18 -> 2,7",
-      bulat1(estimasi.get(ma.id).est) === 9.5 &&
-        bulat1(estimasi.get(sandiman.id).est) === 2.7 &&
-        bulat1(estimasi.get(bgnPranata.id).est) === 2.7,
+      "spot check estimasi: MA RI q=632 -> 12,1 | Sandiman q=226 -> 3,2 | BGN Pranata q=18 -> 3,3",
+      bulat1(estimasi.get(ma.id).est) === 12.1 &&
+        bulat1(estimasi.get(sandiman.id).est) === 3.2 &&
+        bulat1(estimasi.get(bgnPranata.id).est) === 3.3,
       `${bulat1(estimasi.get(ma.id).est)} / ${bulat1(estimasi.get(sandiman.id).est)} / ${bulat1(estimasi.get(bgnPranata.id).est)}`,
     );
     const psti = formasi.find((item) => item.id === "71048d33-626f-4f08-a5a0-8adad177fdb1");
     check(
-      "formasi pantau MA RI (JP4291350, 632 kursi, 6 jurusan): estimasi 9,5 : 1 kategori moderat",
+      "formasi pantau MA RI (JP4291350, 632 kursi, 6 jurusan): estimasi 12,1 : 1 kategori moderat",
       psti?.instansi_singkat === "MA RI" &&
         psti?.jabatan_kode === "JP4291350" &&
         psti?.jenis_formasi === "UMUM" &&
         psti?.jumlah === 632 &&
         psti?.jumlah_jurusan === 6 &&
         psti?.fokus_kurang_dari_10 === true &&
-        bulat1(estimasi.get(psti.id).est) === 9.5 &&
+        bulat1(estimasi.get(psti.id).est) === 12.1 &&
         kategori(estimasi.get(psti.id).est) === "moderat",
       psti ? `${bulat1(estimasi.get(psti.id).est)} / ${kategori(estimasi.get(psti.id).est)}` : "tidak ditemukan",
     );
@@ -615,7 +615,7 @@ section("7. Tier jurusan, estimasi per formasi & 30 rekomendasi");
       const est = estimasi.get(item.id);
       return est && est.est > 0 && bulat1(est.est) < EST_MAKS;
     });
-    check("pool rekomendasi = 115 formasi (UMUM, kuota >= 2, estimasi < 15 : 1)", pool.length === 115, `dapat ${pool.length}`);
+    check("pool rekomendasi = 112 formasi (UMUM, kuota >= 2, estimasi < 15 : 1)", pool.length === 112, `dapat ${pool.length}`);
     check(
       "Kemenkum (estimasi minimum > 30) tidak masuk pool",
       !pool.some((item) => item.instansi_singkat === "Kemenkum"),
@@ -655,7 +655,7 @@ section("7. Tier jurusan, estimasi per formasi & 30 rekomendasi");
       terpilih.push(row);
     }
 
-    check("rekomendasi berisi tepat 30 formasi", terpilih.length === 30, `dapat ${terpilih.length}`);
+    check("rekomendasi berisi 28 formasi (kandidat lolos batas diversitas habis sebelum target 30)", terpilih.length === 28, `dapat ${terpilih.length}`);
     check("semua formasi rekomendasi unik", new Set(terpilih.map((row) => row.item.id)).size === terpilih.length);
     check("semua rekomendasi berjenis UMUM & kuota ≥ 2", terpilih.every((row) => row.item.jenis_formasi === "UMUM" && row.item.jumlah >= 2));
     check("semua estimasi rekomendasi < 15 : 1 & berkategori Longgar/Moderat", terpilih.every((row) => bulat1(row.est) < 15 && ["longgar", "moderat"].includes(row.kategori)));
@@ -666,20 +666,20 @@ section("7. Tier jurusan, estimasi per formasi & 30 rekomendasi");
     );
     const kursi = terpilih.reduce((sum, row) => sum + row.item.jumlah, 0);
     const jumlahInstansi = new Set(terpilih.map((row) => row.item.instansi)).size;
-    check("total kursi rekomendasi = 1.041", kursi === 1041, `dapat ${kursi}`);
+    check("total kursi rekomendasi = 1.033", kursi === 1033, `dapat ${kursi}`);
     check("instansi rekomendasi = 7", jumlahInstansi === 7, `dapat ${jumlahInstansi}`);
     check("kuota minimum rekomendasi = 2 & maksimum = 632", Math.min(...terpilih.map((row) => row.item.jumlah)) === 2 && Math.max(...terpilih.map((row) => row.item.jumlah)) === 632);
     check("9 rekomendasi berkuota >= 10", terpilih.filter((row) => row.item.jumlah >= 10).length === 9);
     check("11 rekomendasi masuk tier < 10 jurusan", terpilih.filter((row) => row.item.jumlah_jurusan < 10).length === 11);
-    check("20 rekomendasi masuk tier < 20 jurusan", terpilih.filter((row) => row.item.jumlah_jurusan < 20).length === 20);
-    check("21 rekomendasi masuk tier < 30 jurusan", terpilih.filter((row) => row.item.jumlah_jurusan < 30).length === 21);
+    check("18 rekomendasi masuk tier < 20 jurusan", terpilih.filter((row) => row.item.jumlah_jurusan < 20).length === 18);
+    check("19 rekomendasi masuk tier < 30 jurusan", terpilih.filter((row) => row.item.jumlah_jurusan < 30).length === 19);
     const sebaran = {};
     for (const row of terpilih) sebaran[row.item.instansi_singkat] = (sebaran[row.item.instansi_singkat] ?? 0) + 1;
     check(
-      "sebaran instansi: Kemendiktisaintek 8 | Kemenhut 8 | BGN 6 | BPS 5 | Kemendikdasmen 1 | MA RI 1 | Kejaksaan RI 1",
+      "sebaran instansi: Kemendiktisaintek 8 | Kemenhut 8 | BGN 4 | BPS 5 | Kemendikdasmen 1 | MA RI 1 | Kejaksaan RI 1",
       sebaran.Kemendiktisaintek === 8 &&
         sebaran.Kemenhut === 8 &&
-        sebaran.BGN === 6 &&
+        sebaran.BGN === 4 &&
         sebaran.BPS === 5 &&
         sebaran.Kemendikdasmen === 1 &&
         sebaran["MA RI"] === 1 &&
@@ -698,21 +698,21 @@ section("7. Tier jurusan, estimasi per formasi & 30 rekomendasi");
       terpilih[0]?.item.instansi_singkat === "MA RI" &&
         terpilih[0]?.item.nama_jabatan === "Penata Kelola Sistem dan Teknologi Informasi" &&
         terpilih[0]?.item.jumlah === 632 &&
-        bulat1(terpilih[0].skor) === 68.4 &&
+        bulat1(terpilih[0].skor) === 66.6 &&
         terpilih[1]?.item.instansi_singkat === "Kemendiktisaintek" &&
         terpilih[1]?.item.nama_jabatan === "Analis Kerja Sama Ahli Pertama" &&
         bulat1(terpilih[1].skor) === 66.1 &&
         terpilih[2]?.item.instansi_singkat === "Kejaksaan RI" &&
         terpilih[2]?.item.nama_jabatan === "Sandiman Ahli Pertama" &&
         terpilih[2]?.item.jumlah === 226 &&
-        bulat1(terpilih[2].skor) === 65.8 &&
+        bulat1(terpilih[2].skor) === 64.5 &&
         terpilih[3]?.item.instansi_singkat === "Kemendiktisaintek" &&
         terpilih[3]?.item.nama_jabatan === "Pranata Komputer Ahli Pertama" &&
         terpilih[3]?.item.lokasi_ringkas.includes("Mulawarman") &&
-        bulat1(terpilih[3].skor) === 65.4 &&
+        bulat1(terpilih[3].skor) === 64.3 &&
         terpilih[4]?.item.instansi_singkat === "BGN" &&
         terpilih[4]?.item.nama_jabatan === "Pranata Komputer Ahli Pertama" &&
-        bulat1(terpilih[4].skor) === 53.1,
+        bulat1(terpilih[4].skor) === 51.6,
       top5.join(" || "),
     );
     check(

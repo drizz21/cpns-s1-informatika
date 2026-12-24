@@ -26,6 +26,7 @@ import {
 import {
   getEstimasiFormasiById,
   getFormasiById,
+  getRekomendasiFormasi,
   getStatistikInstansi,
   getStatistikPelamar,
 } from "@/lib/data";
@@ -44,19 +45,23 @@ import {
 const PSTI_ID = "71048d33-626f-4f08-a5a0-8adad177fdb1";
 const DISABILITAS_ID = "c138c62d-efc9-4264-a447-b9cb74c36948";
 
-export const metadata: Metadata = {
-  title: "Pantau Formasi PSTI Mahkamah Agung RI - Pelamar & Submit CPNS 2026",
-  description:
-    "Pemantau formasi Penata Kelola Sistem dan Teknologi Informasi (JP4291350) Mahkamah Agung RI: 632 kursi, 6 jurusan. Angka resmi BKN 21 Desember 2026 untuk MA RI (109.620 pelamar, 74.460 submit) plus estimasi pangsa formasi yang berlabel jelas sebagai model situs, bukan resmi BKN.",
-  alternates: { canonical: "/pantau/psti-ma-ri/" },
-  openGraph: {
-    title:
-      "Pantau Formasi PSTI Mahkamah Agung RI - Pelamar & Submit CPNS 2026",
-    description:
-      "632 kursi, 6 jurusan, kode JP4291350. Angka resmi BKN untuk MA RI dan estimasi pangsa formasi yang berlabel estimasi.",
-    type: "article",
-  },
-};
+export function generateMetadata(): Metadata {
+  const stat = getStatistikPelamar();
+  const ma = getStatistikInstansi().find((row) => row.singkat === "MA RI");
+  const description = `Pemantau formasi Penata Kelola Sistem dan Teknologi Informasi (JP4291350) Mahkamah Agung RI: 632 kursi, 6 jurusan. Angka resmi BKN ${stat.snapshot.label} untuk MA RI (${formatNumber(ma?.pelamar ?? 0)} pelamar, ${formatNumber(ma?.submit ?? 0)} submit) plus estimasi pangsa formasi yang berlabel jelas sebagai model situs, bukan resmi BKN.`;
+  return {
+    title: "Pantau Formasi PSTI Mahkamah Agung RI - Pelamar & Submit CPNS 2026",
+    description,
+    alternates: { canonical: "/pantau/psti-ma-ri/" },
+    openGraph: {
+      title:
+        "Pantau Formasi PSTI Mahkamah Agung RI - Pelamar & Submit CPNS 2026",
+      description:
+        "632 kursi, 6 jurusan, kode JP4291350. Angka resmi BKN untuk MA RI dan estimasi pangsa formasi yang berlabel estimasi.",
+      type: "article",
+    },
+  };
+}
 
 function labelRilis(iso: string): string {
   const date = new Date(iso);
@@ -152,6 +157,7 @@ export default function PantauPstiMaRiPage() {
   const estimasi = getEstimasiFormasiById(PSTI_ID);
   const saudara = getFormasiById(DISABILITAS_ID);
   const estimasiSaudara = getEstimasiFormasiById(DISABILITAS_ID);
+  const rekomendasiCount = getRekomendasiFormasi().ringkasan.total;
 
   if (!ma || !formasi || !estimasi) notFound();
 
@@ -1234,7 +1240,7 @@ export default function PantauPstiMaRiPage() {
                 href="/rekomendasi/"
                 className="inline-flex items-center gap-1.5 underline decoration-cream/25 underline-offset-2 hover:text-cream"
               >
-                30 formasi rekomendasi
+                {rekomendasiCount} formasi rekomendasi
               </Link>
             </div>
           </div>

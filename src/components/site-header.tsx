@@ -7,7 +7,13 @@ import { ArrowUpRight, Asterisk, Menu, Star, X } from "lucide-react";
 
 const SSCASN_URL = "https://sscasn.bkn.go.id/daftar-formasi";
 
-export function SiteHeader({ fokusCount }: { fokusCount: number }) {
+export function SiteHeader({
+  fokusCount,
+  rekomendasiCount,
+}: {
+  fokusCount: number;
+  rekomendasiCount: number;
+}) {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
 
@@ -72,7 +78,7 @@ export function SiteHeader({ fokusCount }: { fokusCount: number }) {
               aria-hidden="true"
               className={isRekomendasi ? "text-lime" : "text-moss"}
             />
-            Rekomendasi 30
+            Rekomendasi {rekomendasiCount}
           </Link>
           <Link href="/rasio-pelamar/" className={linkClass(isRasio)}>
             Rasio Pelamar
@@ -162,10 +168,10 @@ export function SiteHeader({ fokusCount }: { fokusCount: number }) {
                   aria-hidden="true"
                   className={isRekomendasi ? "text-lime" : "text-moss"}
                 />
-                30 Formasi Rekomendasi
+                {rekomendasiCount} Formasi Rekomendasi
               </span>
               <span className="rounded-full bg-lime px-2 py-0.5 font-mono text-[10px] font-bold text-ink">
-                30
+                {rekomendasiCount}
               </span>
             </Link>
             <Link

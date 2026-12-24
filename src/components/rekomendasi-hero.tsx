@@ -62,7 +62,7 @@ export function RekomendasiHero({
             Beranda
           </Link>
           <ChevronRight size={12} aria-hidden="true" />
-          <span className="text-cream/80">Rekomendasi 30</span>
+          <span className="text-cream/80">Rekomendasi {ringkasan.total}</span>
         </nav>
 
         <div className="mt-9 grid items-end gap-10 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-14">

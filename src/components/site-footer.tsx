@@ -1,12 +1,18 @@
 import Link from "next/link";
 import { ArrowUpRight, Asterisk } from "lucide-react";
-import { getDataset, getStats, getTierStats } from "@/lib/data";
+import {
+  getDataset,
+  getRekomendasiFormasi,
+  getStats,
+  getTierStats,
+} from "@/lib/data";
 import { formatNumber, formatTanggalWaktu } from "@/lib/format";
 
 export function SiteFooter() {
   const { meta } = getDataset();
   const stats = getStats();
   const tier30 = getTierStats().find((tier) => tier.kode === "lt30");
+  const rekomendasi = getRekomendasiFormasi().ringkasan;
 
   return (
     <footer className="relative overflow-hidden bg-ink text-cream">
@@ -82,9 +88,9 @@ export function SiteFooter() {
                   href="/rekomendasi/"
                   className="underline-sweep inline-flex items-center gap-2"
                 >
-                  30 formasi rekomendasi
+                  {rekomendasi.total} formasi rekomendasi
                   <span className="rounded-full bg-cream/10 px-2 py-0.5 font-mono text-[10px] text-cream/70">
-                    30
+                    {rekomendasi.total}
                   </span>
                 </Link>
               </li>

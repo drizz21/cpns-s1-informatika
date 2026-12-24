@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ArrowUpRight, GraduationCap, Info } from "lucide-react";
+import { getRekomendasiFormasi } from "@/lib/data";
 import type { StatistikInstansiLengkap } from "@/lib/rasio";
 import { bulat1 } from "@/lib/rasio";
 import {
@@ -33,6 +34,7 @@ export function RasioInformatika({
     (sum, row) => sum + (row.informatika?.fokus ?? 0),
     0,
   );
+  const rekomendasi = getRekomendasiFormasi().ringkasan;
 
   return (
     <section className="border-b border-ink/10 bg-paper py-14 md:py-20">
@@ -247,7 +249,7 @@ export function RasioInformatika({
                   href="/rekomendasi/"
                   className="group inline-flex h-11 items-center justify-between gap-2 rounded-full bg-ink px-4 text-xs font-bold text-cream transition-colors hover:bg-forest-light"
                 >
-                  Lihat 30 formasi rekomendasi
+                  Lihat {rekomendasi.total} formasi rekomendasi
                   <ArrowUpRight
                     size={14}
                     aria-hidden="true"
@@ -299,7 +301,7 @@ export function RasioInformatika({
                   href="/rekomendasi/"
                   className="font-bold text-lime underline decoration-lime/40 underline-offset-2 hover:decoration-lime"
                 >
-                  30 formasi rekomendasi
+                  {rekomendasi.total} formasi rekomendasi
                 </Link>{" "}
                 memakai estimasi yang jelas berlabel “estimasi”, bukan angka
                 resmi BKN.

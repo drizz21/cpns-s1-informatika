@@ -6,7 +6,7 @@ import {
 } from "next/font/google";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
-import { getStats, getTierStats } from "@/lib/data";
+import { getRekomendasiFormasi, getStats, getTierStats } from "@/lib/data";
 import "./globals.css";
 
 const plusJakarta = Plus_Jakarta_Sans({
@@ -62,13 +62,17 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   const stats = getStats();
   const tier30 = getTierStats().find((tier) => tier.kode === "lt30");
+  const rekomendasiCount = getRekomendasiFormasi().ringkasan.total;
 
   return (
     <html lang="id">
       <body
         className={`${plusJakarta.variable} ${instrumentSerif.variable} ${jetbrainsMono.variable} flex min-h-dvh flex-col bg-paper font-sans text-ink antialiased`}
       >
-        <SiteHeader fokusCount={tier30?.formasi ?? stats.totalFokus} />
+        <SiteHeader
+          fokusCount={tier30?.formasi ?? stats.totalFokus}
+          rekomendasiCount={rekomendasiCount}
+        />
         <main className="flex-1">{children}</main>
         <SiteFooter />
       </body>
